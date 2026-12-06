@@ -662,4 +662,22 @@
     <string name="toastdeleted_sources">Show the toast for</string>
     <string name="toastdeleted_sources_sum">Choose which chats show the deleted message toast</string>
     <string name="private_chats">Private chats</string>
+    <string name="wa_applock_category">App Lock</string>
+    <string name="wa_applock_enabled">Enable WhatsApp App Lock</string>
+    <string name="wa_applock_enabled_sum">Require a PIN when opening WhatsApp</string>
+    <string name="wa_applock_set_pin">App Lock PIN</string>
+    <string name="wa_applock_pin_unset_sum">No PIN set — tap to configure</string>
+    <string name="wa_applock_pin_set_sum">PIN configured — tap to change or clear</string>
+    <string name="wa_applock_pin_hint">Enter PIN (min 4 digits)</string>
+    <string name="wa_applock_pin_confirm_hint">Confirm PIN</string>
+    <string name="wa_applock_pin_too_short">PIN must be at least 4 digits</string>
+    <string name="wa_applock_pin_mismatch">PINs do not match</string>
+    <string name="wa_applock_save">Save</string>
+    <string name="wa_applock_clear_pin">Clear PIN</string>
+    <string name="wa_applock_timeout">Re-lock Delay</string>
+    <string name="wa_applock_timeout_sum">How long after leaving WhatsApp before locking again</string>
+    <string name="wa_applock_timeout_immediately">Immediately</string>
+    <string name="wa_applock_timeout_30s">After 30 seconds</string>
+    <string name="wa_applock_timeout_1m">After 1 minute</string>
+    <string name="wa_applock_timeout_5m">After 5 minutes</string>
 </resources>

@@ -557,6 +557,46 @@ object FeatureCatalog {
         add(
             catalog,
             context,
+            "wa_applock_enabled",
+            R.string.wa_applock_enabled,
+            R.string.wa_applock_enabled_sum,
+            category,
+            fragment,
+            null,
+            "app lock",
+            "lock",
+            "pin",
+            "password"
+        )
+        add(
+            catalog,
+            context,
+            "wa_applock_pin",
+            R.string.wa_applock_set_pin,
+            R.string.wa_applock_pin_unset_sum,
+            category,
+            fragment,
+            null,
+            "pin",
+            "lock",
+            "password"
+        )
+        add(
+            catalog,
+            context,
+            "wa_applock_timeout",
+            R.string.wa_applock_timeout,
+            R.string.wa_applock_timeout_sum,
+            category,
+            fragment,
+            null,
+            "lock",
+            "timeout",
+            "delay"
+        )
+        add(
+            catalog,
+            context,
             "typearchive",
             R.string.hide_archived_chat,
             R.string.hide_archived_chat_sum,

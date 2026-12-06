@@ -61,6 +61,7 @@ import com.wmods.wppenhacer.xposed.features.others.Stickers
 import com.wmods.wppenhacer.xposed.features.others.TextStatusComposer
 import com.wmods.wppenhacer.xposed.features.others.ToastViewer
 import com.wmods.wppenhacer.xposed.features.privacy.AntiWa
+import com.wmods.wppenhacer.xposed.features.privacy.AppLock
 import com.wmods.wppenhacer.xposed.features.privacy.CallPrivacy
 import com.wmods.wppenhacer.xposed.features.privacy.CustomPrivacy
 import com.wmods.wppenhacer.xposed.features.privacy.DndMode
@@ -133,6 +134,7 @@ internal object FeatureRegistry {
         ToastViewer::class.java,
         MenuHome::class.java,
         AntiWa::class.java,
+        AppLock::class.java,
         CustomPrivacy::class.java,
         AudioTranscript::class.java,
         GoogleTranslate::class.java,

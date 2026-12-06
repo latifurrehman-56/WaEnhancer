@@ -2,6 +2,35 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
+    <PreferenceCategory
+        app:icon="@drawable/ic_privacy"
+        app:title="@string/wa_applock_category">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:defaultValue="false"
+            app:icon="@drawable/ic_privacy"
+            app:key="wa_applock_enabled"
+            app:summary="@string/wa_applock_enabled_sum"
+            app:title="@string/wa_applock_enabled" />
+
+        <Preference
+            app:icon="@drawable/ic_privacy"
+            app:key="wa_applock_pin"
+            app:summary="@string/wa_applock_pin_unset_sum"
+            app:title="@string/wa_applock_set_pin" />
+
+        <ListPreference
+            android:defaultValue="0"
+            android:entries="@array/wa_applock_timeout_entries"
+            android:entryValues="@array/wa_applock_timeout_values"
+            app:dependency="wa_applock_enabled"
+            app:icon="@drawable/ic_privacy"
+            app:key="wa_applock_timeout"
+            app:summary="@string/wa_applock_timeout_sum"
+            app:title="@string/wa_applock_timeout" />
+
+    </PreferenceCategory>
+
     <PreferenceCategory app:title="@string/home_screen">
 
         <ListPreference

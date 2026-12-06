@@ -292,4 +292,16 @@
         <item>groups</item>
         <item>status</item>
     </string-array>
+    <string-array name="wa_applock_timeout_entries">
+        <item>@string/wa_applock_timeout_immediately</item>
+        <item>@string/wa_applock_timeout_30s</item>
+        <item>@string/wa_applock_timeout_1m</item>
+        <item>@string/wa_applock_timeout_5m</item>
+    </string-array>
+    <string-array name="wa_applock_timeout_values">
+        <item>0</item>
+        <item>30</item>
+        <item>60</item>
+        <item>300</item>
+    </string-array>
 </resources>
